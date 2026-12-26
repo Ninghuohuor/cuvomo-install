@@ -1,0 +1,7 @@
+{
+  "name": "cuvomo-install",
+  "owner": {"name": "Cuvomo"},
+  "plugins": [
+    {"name": "cuvomo","source":"./plugins/cursor","description":"Search and install free Cuvomo interactions from the public MCP server.","version":"1.0.0"}
+  ]
+}

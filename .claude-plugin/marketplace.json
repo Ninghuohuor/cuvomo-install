@@ -1,0 +1,8 @@
+{
+  "name": "cuvomo-install",
+  "owner": {"name": "Cuvomo"},
+  "metadata": {"description": "Public Cuvomo MCP and Skill for interactive React and Vue components."},
+  "plugins": [
+    {"name": "cuvomo","source":"./plugins/claude","description":"Search and install free Cuvomo interactions from the public MCP server.","version":"1.0.0"}
+  ]
+}

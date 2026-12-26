@@ -1,0 +1,10 @@
+{
+  "privacyPolicyUrl": "https://cuvomo.com/privacy",
+  "name": "cuvomo",
+  "version": "1.0.0",
+  "description": "Find, install and check Cuvomo free interactive components.",
+  "author": {
+    "name": "Cuvomo"
+  },
+  "homepage": "https://cuvomo.com"
+}

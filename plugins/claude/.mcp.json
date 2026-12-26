@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cuvomo-http": {
+      "type": "http",
+      "url": "https://cuvomo.com/mcp"
+    }
+  }
+}
