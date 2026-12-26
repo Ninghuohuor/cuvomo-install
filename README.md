@@ -4,8 +4,8 @@
 
 ## Start in your app
 
-1. [Choose your AI tool](https://cuvomo.com/docs#mcp). Codex, Grok Build and Claude Code can open a prefilled request when your desktop app handles the link. Confirm the target project, review the request and send it.
-2. If the app does not open, choose **Copy for AI** and paste into your project chat. This is also the main path for WorkBuddy and DeepSeek Harness. Claude desktop and web users can download the plugin below.
+1. [Choose your AI tool](https://cuvomo.com/docs#mcp), select **Copy for AI** and paste the request into your chat. Choose **Claude** for both Claude chat and Claude Code. The request covers account setup and project setup. WorkBuddy uses copy and paste.
+2. You can also open Codex, Grok Build or Claude with the request prefilled. Find the Claude Code link under **Other installation options**. DeepSeek Harness copies the request before opening the app, so paste it there. Review the request and send it.
 3. Approve the connection when prompted. In a fresh chat ask the agent to load the Cuvomo Skill, search for a favorite button and report its component ID and version. Opening an app alone does not install anything.
 
 ### Other AI agents
