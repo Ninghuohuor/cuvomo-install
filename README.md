@@ -4,7 +4,7 @@
 
 ## Start in your app
 
-1. [Choose your AI tool](https://cuvomo.com/docs#mcp). Codex, Cursor and Claude Code can open a prefilled request when your desktop app handles the link. Confirm the target project, review the request and send it.
+1. [Choose your AI tool](https://cuvomo.com/docs#mcp). Codex, Grok Build and Claude Code can open a prefilled request when your desktop app handles the link. Confirm the target project, review the request and send it.
 2. If the app does not open, choose **Copy for AI** and paste into your project chat. This is also the main path for WorkBuddy and DeepSeek Harness. Claude desktop and web users can download the plugin below.
 3. Approve the connection when prompted. In a fresh chat ask the agent to load the Cuvomo Skill, search for a favorite button and report its component ID and version. Opening an app alone does not install anything.
 
@@ -30,10 +30,12 @@ Use **one** installation method per client. Review the scripts in `install/` bef
 | Client | Command | Scope |
 | --- | --- | --- |
 | Codex CLI | `npx --yes https://cuvomo.com/downloads/cuvomo-setup-1.0.0.tgz` | User MCP and project Skill |
-| Cursor | `npx --yes https://cuvomo.com/downloads/cuvomo-connect-1.0.0.tgz cursor` | Project .cursor |
+| Grok Build | `npx --yes https://cuvomo.com/downloads/cuvomo-connect-1.0.0.tgz cursor` | Project `.cursor` |
 | Claude Code | `npx --yes https://cuvomo.com/downloads/cuvomo-connect-1.0.0.tgz claude-code` | Project .mcp.json and .claude/skills |
 | WorkBuddy | `npx --yes https://cuvomo.com/downloads/cuvomo-connect-1.0.0.tgz workbuddy` | User .workbuddy |
 | DeepSeek Harness | `npx --yes https://cuvomo.com/downloads/cuvomo-connect-1.0.0.tgz deepseek` | User DSH patch and project .dsh/skills |
+
+Grok Build (formerly Cursor) still uses [the `.cursor` project folder](https://docs.grok.com/build/agents-window/mcp). Keep the `cursor` argument in the command above.
 
 Restart the client, approve Cuvomo if prompted and ask for a free component ID and version. Verify your client actually calls search_examples and get_example. Network checks in the installer cannot verify model access. Avoid sending secrets, personal data or private code. [Privacy](https://cuvomo.com/privacy) · [Terms](https://cuvomo.com/terms)
 
