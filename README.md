@@ -2,6 +2,16 @@
 
 [Choose your client on Cuvomo](https://cuvomo.com/docs#mcp) to connect the public MCP server and install the matching Skill. This repository contains the standalone installation files only. No Cuvomo account is required for the 33 free components. Client accounts and approvals are separate. Free components are for personal, non-commercial use.
 
+## Start in your app
+
+1. [Choose your AI tool](https://cuvomo.com/docs#mcp). Codex, Cursor and Claude Code can open a prefilled request when your desktop app handles the link. Confirm the target project, review the request and send it.
+2. If the app does not open, choose **Copy for AI** and paste into your project chat. This is also the main path for WorkBuddy and DeepSeek Harness. Claude desktop and web users can download the plugin below.
+3. Approve the connection when prompted. In a fresh chat ask the agent to load the Cuvomo Skill, search for a favorite button and report its component ID and version. Opening an app alone does not install anything.
+
+### Other AI agents
+
+Choose **Other AI agents → Copy for AI**. The prompt asks your agent to check its own documented configuration and install supported features only. For manual setup, add a remote Streamable HTTP server named `cuvomo-http` at `https://cuvomo.com/mcp` or import the [Skill ZIP](https://cuvomo.com/downloads/cuvomo-skill.zip). If the client accepts folders, extract the entire `cuvomo` folder into its skills directory. Preserve existing settings. If neither feature is available, use the copy action on a [component detail page](https://cuvomo.com/explore).
+
 ## Claude Code and Claude
 
 For Claude Code, run these in order in a new session if you prefer a marketplace install.
